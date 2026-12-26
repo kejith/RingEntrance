@@ -4,7 +4,8 @@ Texts and pictures of the pages on CurseForge and Wago. They are updated by hand
 
 | Field | Value |
 | --- | --- |
-| Project | Ring Entrance |
+| Project | Ring Entrance (ID 1907022) |
+| Wago | `ring-entrance` (ID aNDD9pNo) |
 | Summary | A random wrestler makes an entrance and hits a finisher in a full-screen 3D ring on every level up. |
 | License | GNU General Public License version 3 (GPLv3) |
 | Logo | `logo.png` |

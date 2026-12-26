@@ -1,0 +1,18 @@
+## Interface: 16001
+## Title: Ring Entrance
+## IconTexture: Interface\AddOns\RingEntrance\media\Icon
+## Notes: A random wrestler makes an entrance and hits a finisher on every level up.
+## Notes-deDE: Bei jedem Level-up kommt ein zufälliger Wrestler mit Intro und Finisher.
+## Author: Kejith
+## Version: 0.3.0
+## X-Website: https://github.com/kejith/RingEntrance
+## X-License: GPL-3.0
+## SavedVariables: RingEntranceDB
+
+Locales.lua
+Roster.lua
+Looks.lua
+Moves.lua
+Stage.lua
+Core.lua
+Test.lua

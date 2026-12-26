@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.zip
+.release/
+.release-changelog.md
+build/
+CLAUDE.local.md
+.claude/settings.local.json
+.env
+.env.*

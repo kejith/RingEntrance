@@ -1,0 +1,22 @@
+# Packaging for CurseForge, Wago and GitHub releases (https://github.com/BigWigsMods/packager).
+package-as: RingEntrance
+enable-nolib-creation: no
+
+manual-changelog:
+  filename: .release-changelog.md
+  markup-type: markdown
+
+ignore:
+  - README.md
+  - CHANGELOG.md
+  - .release-changelog.md
+  - CONTRIBUTING.md
+  - CLAUDE.md
+  - .claude
+  - .githooks
+  - logo.png
+  - docs
+  - tests
+  - scripts
+  - justfile
+  - .previews
